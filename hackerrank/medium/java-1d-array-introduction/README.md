@@ -1,4 +1,4 @@
-# Java Primality Test
+# Java 1D Array
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-yellow)
 
@@ -53,36 +53,13 @@ You are not responsible for printing any output to stdout. Locked code in the ed
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-10T16:11:46.421Z  
+**Submitted:** 2026-12-12T09:51:20.434Z  
 
 ```java
-import java.io.*;
-import java.math.*;
-import java.security.*;
-import java.text.*;
-import java.util.*;
-import java.util.concurrent.*;
-import java.util.regex.*;
 
-
-
-public class Solution {
-    public static void main(String[] args) throws IOException {
-        BufferedReader bufferedReader = new BufferedReader(new InputStreamReader(System.in));
-
-        String n = bufferedReader.readLine();
-        BigInteger b = new BigInteger(n);
-        boolean isPrime = b.isProbablePrime(100);
-        if(isPrime){
-            System.out.println("prime");
-        }
-        else{
-             System.out.println("not prime"); 
-        }
-
-        bufferedReader.close();
-    }
-}
+        int a[] = new int[n];
+         for (int i = 0; i < a.length; i++) {
+            a[i] = scan.nextInt();}
 
 ```
 
